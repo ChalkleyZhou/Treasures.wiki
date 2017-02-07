@@ -23,6 +23,7 @@ type  类型
 level 难度  
 content 问题内容  
 image 图片  
+answer 答案  
 
 #users 用户
 
